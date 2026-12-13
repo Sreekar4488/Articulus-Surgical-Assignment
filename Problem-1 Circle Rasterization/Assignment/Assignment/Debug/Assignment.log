@@ -1,0 +1,11 @@
+﻿  Canvas.cpp
+C:\Users\M Sreekar\Downloads\Articulus_Submission\Problem-1 Circle Rasterization\Assignment\Assignment\Canvas.h(41,43): warning C4100: 'y': unreferenced formal parameter
+C:\Users\M Sreekar\Downloads\Articulus_Submission\Problem-1 Circle Rasterization\Assignment\Assignment\Canvas.h(41,36): warning C4100: 'x': unreferenced formal parameter
+  main.cpp
+C:\Users\M Sreekar\Downloads\Articulus_Submission\Problem-1 Circle Rasterization\Assignment\Assignment\Canvas.h(41,43): warning C4100: 'y': unreferenced formal parameter
+C:\Users\M Sreekar\Downloads\Articulus_Submission\Problem-1 Circle Rasterization\Assignment\Assignment\Canvas.h(41,36): warning C4100: 'x': unreferenced formal parameter
+  MyCanvas.cpp
+C:\Users\M Sreekar\Downloads\Articulus_Submission\Problem-1 Circle Rasterization\Assignment\Assignment\Canvas.h(41,43): warning C4100: 'y': unreferenced formal parameter
+C:\Users\M Sreekar\Downloads\Articulus_Submission\Problem-1 Circle Rasterization\Assignment\Assignment\Canvas.h(41,36): warning C4100: 'x': unreferenced formal parameter
+  Generating Code...
+  Assignment.vcxproj -> C:\Users\M Sreekar\Downloads\Articulus_Submission\Problem-1 Circle Rasterization\Assignment\Debug\Assignment.exe
